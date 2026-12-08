@@ -3,16 +3,16 @@
     "dbdelve-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1795603664,
-        "narHash": "sha256-P/qi11q75R1p9Jv8/oLOiJGpGoJjSQ9xfSGSqJeb6X4=",
+        "lastModified": 1796722562,
+        "narHash": "sha256-xTdGgQt/uoatvFkild/2ADTHTOSx2Rv7Wu+f+ErBYZQ=",
         "owner": "ShayanAbbas1",
         "repo": "dbdelve",
-        "rev": "f890ed411189a98b89b7e3e64e9a91b09523a5cf",
+        "rev": "4773018d7eeee524deeec85f71d6ede4a3e13ef9",
         "type": "github"
       },
       "original": {
         "owner": "ShayanAbbas1",
-        "ref": "v0.8.0",
+        "ref": "v0.8.1",
         "repo": "dbdelve",
         "type": "github"
       }
